@@ -1,0 +1,11 @@
+email,label
+"Congratulations! You won $1000. Click here to claim.",phishing
+"Your account has been suspended. Verify now.",phishing
+"Meeting tomorrow at 10 AM.",safe
+"Project report attached.",safe
+"Update your bank details immediately.",phishing
+"Happy Birthday! Have a nice day.",safe
+"Click this link to get your reward.",phishing
+"Your class starts at 9 AM.",safe
+"Urgent! Login to verify your account.",phishing
+"Please find the attached document.",safe
